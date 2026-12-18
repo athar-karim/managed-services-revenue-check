@@ -40,6 +40,16 @@ Managed-services billing can fall short of what the contract and the month's act
 
 **Screens in the Demo:** Overview · By Service · Status Grid · Client View · Not-Billed Reasons · New and Stopped · Trends · Month in Review · Weekly Review · Codes and Checks · Settings · Definitions
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Service-Line Revenue** | Revenue billed for each service line in the month. |
+| **Should-Have-Been-Billed** | The revenue that should have been billed under the service and tier rules. |
+| **Billing Gap and Unexplained Gap** | The difference between billed and should-have-been-billed, and the part of it with no reason. |
+| **Active, New and Stopped Client-Service Pairs** | Active pairs in scope, plus new, restarted and stopped client-service pairs. |
+| **Weekly Review Status** | Stopped, no-usage and unexplained lines raised, confirmed and still open at week end, by owner. |
+
 ## How It Works
 
 ```text
